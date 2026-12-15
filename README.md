@@ -26,6 +26,10 @@ La fenêtre Allegro n'a pas été compilée ni exécutée dans l'environnement d
 
 Les algorithmes partent de l'état courant. Une solution trouvée est rejouée automatiquement. Les cases mortes statiques sont rouges lorsque le filtrage est actif. Les limites par défaut sont de 150 000 nœuds explorés et 5 secondes. Un arrêt sur limite ne veut pas dire que le niveau est insoluble.
 
+## Commande Allegro installateur 
+Il faut se cd au bon fichier avant tout, ensuite :
+$ g++ -std=c++17 -O2 main.cpp Maze.cpp GraphicAllegro5.cpp Board.cpp Solver.cpp -o sokoban.exe -lallegro_image -lallegro_font -lallegro_primitives -lallegro -lpsapi
+
 ## Tester sans Allegro (C++17)
 
 Depuis la racine du projet :
