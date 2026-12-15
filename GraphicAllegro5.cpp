@@ -89,7 +89,7 @@ void GraphicAllegro5::show()
         throw std::runtime_error("Failed to create display!");
     }
     al_set_window_position(this->pDisplay, 100, 50);
-    imageClearToColor(COLOR_WHITE);
+    imageClearToColor(al_map_rgb(13,20,32));
 }
 
 bool GraphicAllegro5::init()
@@ -171,7 +171,7 @@ void GraphicAllegro5::imageClearToColor(ALLEGRO_COLOR color)
 void GraphicAllegro5::clear()
 {
     al_set_target_bitmap(al_get_backbuffer(pDisplay));
-    imageClearToColor(COLOR_WHITE);
+    imageClearToColor(al_map_rgb(13,20,32));
 }
 
 void GraphicAllegro5::drawCircle(int x, int y, int radius, ALLEGRO_COLOR color, int fill, bool coord) const
