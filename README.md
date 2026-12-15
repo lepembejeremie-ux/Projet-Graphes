@@ -1,4 +1,4 @@
-# Sokoban — Projet de théorie des graphes
+# Sokoban Projet de théorie des graphes
 
 **Steeven LEPEMBE · Maëlys FIATY · Clementine AMBANI**  
 Bachelor BIC3 — ESILV
